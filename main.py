@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Es Krim Rasa Kemarin — cerita pendek untuk animasi (<=1000 karakter)
 """Cerita Pendek Terbaik untuk Animasi AI — make.fun bounty entry.
 
 Program (harness program/v1): writes one original Indonesian short story
